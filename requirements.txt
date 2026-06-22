@@ -1,0 +1,8 @@
+# Core requirements for Ghost / Invisibility Mode
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
+# Note: mediapipe is required for the AI Invisibility tab.
+# It requires Python 3.8 - 3.12 on Windows.
+# If you are running Python 3.13, you can still run all other effects.
+mediapipe>=0.10.0
